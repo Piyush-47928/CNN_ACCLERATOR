@@ -77,6 +77,3 @@ The included [`docs/synthesis-utilization.rpt`](docs/synthesis-utilization.rpt) 
 - Inspect the synthesized hierarchy to confirm that the compute datapath is present.
 - Add timing constraints, then run implementation and validate on hardware if a target board is available.
 
-## Credits
-
-Project presentation credits Piyush Sharma and Sonu Sharma, Electronics and Communication Engineering, DCRUST, Murthal. The architecture figures in `docs/images/` are PNG exports from that presentation.
