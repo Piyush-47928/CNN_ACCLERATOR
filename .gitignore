@@ -1,0 +1,17 @@
+# Vivado generated output
+Design_Sorces.cache/
+Design_Sorces.hw/
+Design_Sorces.ip_user_files/
+Design_Sorces.runs/
+Design_Sorces.sim/
+
+# Editor, simulator and operating-system files
+*.jou
+*.log
+*.wdb
+*.wcfg
+*.pb
+*.str
+*.backup.*
+.DS_Store
+Thumbs.db
